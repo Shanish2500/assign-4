@@ -15,10 +15,10 @@ public class StudentManagement {
 
 	public static void main(String[] args) {
 		
-		StudentManagement obj1 = new StudentManagement("manish");
+		StudentManagement obj1 = new StudentManagement("Dhoni");
 		
-		StudentManagement obj2 = new StudentManagement("afrah",21);
-		StudentManagement obj3 = new StudentManagement("sherin",21);
+		StudentManagement obj2 = new StudentManagement("Kholi",21);
+		StudentManagement obj3 = new StudentManagement("Rohit",21);
 		
 		System.out.println(obj1.name);
 		System.out.println(obj2.name + " " + obj2.age);
